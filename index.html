@@ -323,7 +323,8 @@
     #printSheet .p-sign .sign-blank{height:30px;}
     #printSheet .p-sign .sign-rule{border-top:1px solid #333; margin-bottom:4px;}
     #printSheet .p-sign .name{font-size:9.7px; font-weight:600; color:var(--navy-900);}
-    #printSheet .p-sign .crm{font-size:8.5px; color:#555;}
+    #printSheet .p-sign .specialty{font-size:8.3px; color:var(--wine-700); margin-top:1px;}
+    #printSheet .p-sign .crm{font-size:8.5px; color:#555; margin-top:1px;}
   }
 </style>
 </head>
@@ -723,7 +724,7 @@ function buildPrintSheet(total, info){
       ${logoHtml}
       <div>
         <div class="p-title">Escore de Caprini — Risco de TEV</div>
-        <div class="p-sub">CRM-PR 42978 · RQE 33968</div>
+        <div class="p-sub">CRM-PR 42978 · RQE 33968 e 40425</div>
       </div>
     </div>
     ${procHtml}
@@ -741,8 +742,9 @@ function buildPrintSheet(total, info){
       <div class="p-sign">
         <div class="sign-blank">&nbsp;</div>
         <div class="sign-rule"></div>
-        <div class="name">Dr. Luiz Filipe Woellner</div>
-        <div class="crm">CRM-PR 42978 · RQE 33968</div>
+        <div class="name">Dr. Luiz Filipe A. Woellner</div>
+        <div class="specialty">Cirurgia Vascular e Endovascular</div>
+        <div class="crm">CRM-PR 42978 / RQE 33968 e 40425</div>
       </div>
     </div>
   `;
